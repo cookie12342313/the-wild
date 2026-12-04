@@ -1,0 +1,9 @@
+{
+  "name": "the-wild",
+  "version": "1.0.0",
+  "description": "Co-op cabin survival. Join rooms by code. Phones and PCs.",
+  "main": "server.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
